@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+#root, body, html {
+  margin: 0;
+  padding: 0;
+  height: auto;
+  min-height: 100%;
+};
+
+html {
+  scroll-behavior: smooth;
+}
